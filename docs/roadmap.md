@@ -1,23 +1,36 @@
-v0.1
------
-✓ Parse build.xml
-✓ Build Ant model
-✓ Generate simple pom.xml
+0.1 Foundation
+-------------
+✓ Read build.xml
+✓ Build Ant object model
+✓ Generate minimal pom.xml
 
-v0.2
------
-□ Dependency detection
-□ Source/resource detection
-□ Plugin detection
+0.2 Build Analysis
+------------------
+□ Analyze properties
+□ Analyze paths
+□ Analyze targets
+□ Analyze imports
+□ Build MigrationModel
 
-v0.3
------
+0.3 Maven Generation
+--------------------
+□ Generate dependencies
+□ Generate plugins
+□ Generate repositories
+□ Generate resources
+□ Generate source directories
+
+0.4 Advanced Migration
+----------------------
 □ Multi-module projects
 □ Ivy support
-□ Reports
+□ Ant-Contrib tasks
+□ Custom task detection
 
-v1.0
------
-□ Complete Ant task coverage
-□ Integration tests
+1.0 Production Ready
+--------------------
 □ CLI
+□ Configuration file
+□ HTML migration report
+□ Integration tests
+□ Documentation

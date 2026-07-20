@@ -1,11 +1,24 @@
+Pipeline
+
 build.xml
-     │
-     ├── AntProjectLoader
-     ├── AntXmlLoader
-     │
-     ▼
- AntProject
-     │
-     ├── Analyzer
-     ├── Report Generator
-     └── Maven Generator
+│
+▼
+AntProjectLoader
+│
+▼
+AntProject
+│
+▼
+AnalysisPipeline
+│
+▼
+MigrationModel
+│
+▼
+MavenProjectBuilder
+│
+▼
+MavenProject
+│
+▼
+PomWriter
